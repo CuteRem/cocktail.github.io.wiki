@@ -2,7 +2,6 @@
 <html lang="zh">
 <head>
 <meta charset="UTF-8">
-<title>各种鸡尾酒配方</title>
 </head>
 <body>
 
